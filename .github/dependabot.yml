@@ -6,6 +6,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    assignees:
+      - "sebastiansells13-bot"
     groups:
       build-tools:
         patterns: ["*"]
@@ -15,6 +17,8 @@ updates:
     directory: /
     schedule:
       interval: weekly
+    assignees:
+      - "sebastiansells13-bot"
     groups:
       actions:
         patterns: ["*"]
