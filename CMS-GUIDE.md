@@ -14,6 +14,7 @@ You can update the site yourself, with no code.
 - **Home Page**: the red banner at the top, the hero photo, and the intro text.
 - **What We Carry**: the product categories, each with a photo and a short description.
 - **Photo Gallery**: the Instagram-style photo grid. Add, remove or reorder photos.
+  The home page shows the first 9; the What We Carry page shows them all.
 - **About Page**: the shop's story and photo.
 - **News & Events**: announcements, farmers market days, new arrivals. Each post has a
   title, short summary, date, type, an image or flyer, and body text.

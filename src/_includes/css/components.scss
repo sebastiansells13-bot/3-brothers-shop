@@ -733,6 +733,24 @@
   }
 }
 
+// Sign photos on the Visit page: a 4:3 photo beside a 3:4 one, at equal height.
+.signs {
+  display: grid;
+  grid-template-columns: 16fr 9fr;
+  gap: 2rem;
+  max-width: 52rem;
+  margin: 0 auto;
+
+  img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  @media (max-width: 560px) {
+    grid-template-columns: 1fr;
+  }
+}
+
 // News
 .news-strip {
   @extend .wood;
