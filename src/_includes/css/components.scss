@@ -1094,3 +1094,24 @@
     text-align: center;
   }
 }
+
+// Share button on news posts. The bar itself is vendored (css/_share-bar.scss);
+// it takes its colours and type from these properties.
+.share {
+  margin: 1.25rem 0;
+  --share-surface: #{$parchment};
+  --share-ink: #{$ink};
+  --share-display: #{$font-heading};
+  --share-weight: 400;
+  --share-action: #{$red};
+  --share-on-action: #fff;
+
+  > [data-share-open] {
+    padding: 0.5rem 1.1rem;
+    border: 2px solid $red;
+    border-radius: 4px;
+    background: transparent;
+    color: $red-dark;
+    font-weight: 700;
+  }
+}

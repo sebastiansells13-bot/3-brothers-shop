@@ -16,6 +16,7 @@ layout: layouts/base.njk
       {% if image %}<figure class="framed post__image"><img src="{{ image }}" alt="{{ title }}"{% if titleEs %} data-alt-es="{{ titleEs }}"{% endif %}></figure>{% endif %}
       <div class="post__body prose">
         {{ bilingual(content, bodyEs | markdown if bodyEs else "", "div", true) }}
+        {% include "components/share.njk" %}
         <p><a class="btn btn--ghost" href="/news/" data-i18n="news.all">&larr; All news</a></p>
       </div>
     </div>

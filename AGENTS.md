@@ -33,6 +33,11 @@ Keep it up to date as the site diverges from the template.
   Spanish in both languages on purpose. Never put `data-i18n` on an element with child
   elements (it replaces `textContent`), and keep the header fitting in both languages at
   961px (the menu collapses at 960px).
+- **Share button**: `components/share.njk` on news posts. The bar in `js/vendor/` and
+  `css/_share-bar.scss` is vendored unmodified (see `js/vendor/NOTICE.md`);
+  `js/share-init.js` mounts it and remounts on a language switch. Its Instagram option
+  draws a Story or Post image in the browser from the page's `og:image`. The bar brings
+  its own English and Spanish labels, so they aren't in `i18n.json`.
 - **SEO**: `base.njk` builds the `<title>` as `seoTitle` (keyword-first, front matter) or
   `title`, then " · 3 Brothers Shop LLC"; pair a `seoTitle` with a `titleKey` (`seo.*` in
   `i18n.json`) so the Spanish tab title matches. It also emits the canonical URL, Open Graph and

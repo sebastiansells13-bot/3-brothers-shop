@@ -20,11 +20,19 @@ const assetFiles = {
   stylesheet: "src/_includes/css/index.css",
   i18nScript: "src/_includes/js/i18n.js",
   navScript: "src/_includes/js/nav.js",
+  shareLinksScript: "src/_includes/js/vendor/share-links-browser.js",
+  shareBarScript: "src/_includes/js/vendor/share-bar-browser.js",
+  shareInitScript: "src/_includes/js/share-init.js",
+  shareIcons: "src/_includes/js/vendor/share-icons.svg",
 };
 const assetPaths = {
   stylesheet: `/assets/css/index.${contentHash(assetFiles.stylesheet)}.css`,
   i18nScript: `/assets/js/i18n.${contentHash(assetFiles.i18nScript)}.js`,
   navScript: `/assets/js/nav.${contentHash(assetFiles.navScript)}.js`,
+  shareLinksScript: `/assets/js/share-links.${contentHash(assetFiles.shareLinksScript)}.js`,
+  shareBarScript: `/assets/js/share-bar.${contentHash(assetFiles.shareBarScript)}.js`,
+  shareInitScript: `/assets/js/share-init.${contentHash(assetFiles.shareInitScript)}.js`,
+  shareIcons: `/assets/js/share-icons.${contentHash(assetFiles.shareIcons)}.svg`,
 };
 
 // The one inline script: it must run before first paint so a saved Spanish
@@ -197,6 +205,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({
     [assetFiles.i18nScript]: assetPaths.i18nScript.slice(1),
     [assetFiles.navScript]: assetPaths.navScript.slice(1),
+    [assetFiles.shareLinksScript]: assetPaths.shareLinksScript.slice(1),
+    [assetFiles.shareBarScript]: assetPaths.shareBarScript.slice(1),
+    [assetFiles.shareInitScript]: assetPaths.shareInitScript.slice(1),
+    [assetFiles.shareIcons]: assetPaths.shareIcons.slice(1),
   });
   eleventyConfig.addPassthroughCopy({ "src/_includes/favicons": "favicons" });
   eleventyConfig.addPassthroughCopy(".nojekyll");
