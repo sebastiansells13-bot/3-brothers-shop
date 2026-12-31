@@ -1,0 +1,120 @@
+/* Vendored unmodified from aindaco1/dust-wave-platform @ 4c7dcab, packages/site-shell/src/share-bar.css (MIT). See js/vendor/NOTICE.md. */
+/* Width follows the host column, including sidebars and open dialogs. */
+.dw-share { container-type:inline-size; min-width:0 }
+.dw-share-bar {
+  display:flex; flex-wrap:wrap; align-items:center; justify-content:center;
+  gap:var(--share-gap, 10px); margin-inline:auto; max-width:var(--share-width, 670px);
+}
+:where(.dw-share-bar) > :is(a,button) {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px;
+  box-sizing:border-box; min-width:44px; min-height:44px; padding:0;
+  font:inherit; color:inherit; background:transparent; border:0;
+  cursor:pointer; text-decoration:none; touch-action:manipulation;
+}
+.dw-share [hidden] { display:none !important }
+.dw-share-bar > :focus-visible { outline:2px solid currentColor; outline-offset:-2px }
+.dw-share-bar > :is(a,button) > svg { width:var(--share-icon,20px); height:var(--share-icon,20px); fill:currentColor; flex:none }
+.dw-share > .dw-share-bar > :is(a,button) { flex:1 0 44px }
+.dw-share > .dw-share-bar > [data-native] { flex-basis:auto; padding-inline:6px }
+.dw-share > .dw-share-bar:not(.dw-share-inline) + [role=status] {
+  position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden;
+}
+/* A full row needs eleven targets and ten gutters. Below it use balanced
+   rows, keeping the native caption only when it can span two columns. */
+@container (max-width: 655px) {
+  .dw-share > .dw-share-bar:not(.dw-share-subset) { max-width:368px }
+  .dw-share > .dw-share-bar > :is(a,button) { flex:0 0 44px }
+  .dw-share .dw-share-bar [data-native] span { display:none }
+  .dw-share > .dw-share-bar > [data-native] { padding-inline:0; flex-basis:44px }
+}
+@container (min-width:314px) and (max-width:655px) {
+  .dw-share > .dw-share-bar:not(.dw-share-inline,.dw-share-subset) > [data-native] { flex-basis:98px }
+  .dw-share > .dw-share-bar:not(.dw-share-inline,.dw-share-subset) > [data-native] span { display:inline }
+  .dw-share > .dw-share-bar:not(.dw-share-subset) { max-width:344px }
+}
+@container (max-width:313px) {
+  .dw-share > .dw-share-bar:not(.dw-share-subset):has([data-instagram]):not(:has([data-native][hidden])) { max-width:248px }
+}
+.dw-share-picker {
+  box-sizing:border-box; width:min(92vw,410px); max-height:90dvh; margin:auto;
+  padding:clamp(16px,5vw,28px); overflow:auto; border:1px solid currentColor;
+  background:var(--share-surface,Canvas); color:var(--share-ink,CanvasText);
+}
+.dw-share-picker::backdrop { background:#0009 }
+.dw-share-picker h2 { margin:0 0 16px; font-size:1.5em }
+.dw-share-picker form { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:12px }
+.dw-share-picker label { width:100%; font:inherit }
+.dw-share-picker input {
+  display:block; width:100%; box-sizing:border-box; min-height:44px; margin-block:6px;
+  border:1px solid; padding:8px; color:inherit; background:transparent; font-size:16px;
+}
+.dw-share-picker button { background:transparent; color:inherit; font:inherit; min-height:44px; padding-inline:12px; cursor:pointer; border:1px solid }
+[data-share-open] {
+  display:inline-flex; gap:7px; align-items:center; justify-content:center;
+  min-width:44px; min-height:44px; font:inherit; cursor:pointer;
+}
+[data-share-open] svg { fill:currentColor; width:1em; height:1em }
+.dw-share-sheet { width:min(94vw,420px); max-width:94vw; padding:16px; border-radius:var(--share-corner,12px); text-align:left; line-height:1.4 }
+.dw-share-heading { display:flex; align-items:center; justify-content:space-between; margin:0 0 8px }
+.dw-share-heading button { padding:0; width:44px; border:none; font-size:24px }
+.dw-share-sheet .dw-share-bar > button { border:0; padding:0 }
+.dw-share-sheet .dw-share-bar > :is(a,button) { margin:0; background:transparent; color:inherit }
+.dw-share-sheet .dw-share-bar > :is(a,button):hover { opacity:.75 }
+.dw-share-sheet input { width:100%; box-sizing:border-box }
+.dw-share-sheet form { margin-top:10px }
+.dw-share-sheet .dw-share-bar [data-native] span { display:none }
+.dw-share > .dw-share-bar.dw-share-subset, .dw-share-sheet .dw-share > .dw-share-bar {
+  display:flex; flex-wrap:wrap; justify-content:center; gap:10px;
+}
+.dw-share-sheet .dw-share > .dw-share-bar > :is(a,button) { flex:0 0 44px }
+.dw-share-sheet .dw-share-bar > [data-native][hidden] { display:none }
+.dw-share-sheet .dw-share > .dw-share-bar:has([data-native][hidden]) { max-width:266px }
+.dw-share-picker [hidden] { display:none !important }
+.dw-share-art {
+  box-sizing:border-box; width:min(93vw,430px); max-width:94vw; max-height:92dvh;
+  padding:clamp(16px,5vw,26px); border-radius:var(--share-corner,12px);
+  border-color:color-mix(in srgb,currentColor 35%,transparent);
+  font-size:16px; line-height:1.35; text-align:left; text-transform:none; letter-spacing:normal;
+}
+.dw-share-art[open] { display:grid; grid-template-columns:minmax(0,1fr); gap:14px; align-items:center }
+.dw-share-art .dw-share-heading { margin:0; gap:12px }
+.dw-share-art .dw-share-heading strong, .dw-share-art canvas {
+  font-family:var(--share-display,inherit); font-weight:var(--share-weight,700);
+  text-transform:var(--share-case,none);
+}
+.dw-share-art .dw-share-heading strong { font-size:clamp(21px,5vw,26px); line-height:1.12 }
+.dw-share-art canvas {
+  display:block; height:auto; width:auto; max-height:min(35dvh,340px); max-width:100%;
+  margin:2px auto 8px; outline:1px solid color-mix(in srgb,currentColor 24%,transparent);
+}
+.dw-share-art :is(button,input) { box-sizing:border-box; min-width:44px; min-height:48px; margin:0 }
+.dw-share-art .dw-share-heading button { border:none; font:400 28px/1 sans-serif; padding:0 }
+.dw-share-art > button, .dw-share-art .dw-share-formats button {
+  display:block; width:100%; padding:10px 8px; border:1px solid currentColor;
+  border-radius:var(--share-radius,6px); font-size:1em; font-weight:600;
+  line-height:1.25; background:transparent; color:inherit; text-align:center; cursor:pointer;
+}
+.dw-share-art .dw-share-formats { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-bottom:8px }
+.dw-share-formats button span { display:block; font:500 13px/1.2 system-ui,sans-serif; margin-top:4px }
+.dw-share-art .dw-share-formats button[aria-pressed=true] {
+  color:var(--share-surface,Canvas); background:var(--share-ink,CanvasText); border-color:transparent;
+}
+.dw-share-art > button[data-save] {
+  background:var(--share-action,var(--share-ink,CanvasText)); color:var(--share-on-action,var(--share-surface,Canvas));
+  border-color:transparent;
+}
+.dw-share-art > button[data-link] { border:0; text-decoration:underline; text-underline-offset:4px }
+.dw-share-art button:not(:disabled):hover { text-decoration:underline; text-underline-offset:4px }
+.dw-share-art button:disabled { opacity:.65; cursor:wait }
+.dw-share-art :focus-visible { outline:2px solid var(--share-ink,CanvasText); outline-offset:3px }
+.dw-share-art [role=status]:empty { display:none }
+.dw-share-art small, .dw-share-art [role=status] { display:block; font-size:14px; line-height:1.45; text-align:center }
+@media (min-width:700px) and (min-height:540px) {
+  .dw-share-art[open] {
+    width:min(92vw,760px); grid-template-columns: minmax(0,1fr) minmax(290px,1fr);
+    align-content:center; column-gap:32px; grid-auto-flow:row;
+  }
+  .dw-share-art .dw-share-heading { grid-column:1/-1 }
+  .dw-share-art canvas { grid-column:1; grid-row:2/span 7; max-height:min(59dvh,480px); margin:auto }
+  .dw-share-art > :not(canvas,.dw-share-heading) { grid-column:2 }
+}
