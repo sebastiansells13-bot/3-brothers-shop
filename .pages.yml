@@ -81,6 +81,7 @@ content:
 
   - name: gallery
     label: Photo Gallery
+    description: The home page shows the first 9 photos. The What We Carry page shows them all.
     type: file
     path: src/_data/gallery.json
     fields:

@@ -25,7 +25,7 @@
   "home.heroAlt": { "en": "The hand-painted 3 Brothers Shop sign on the sidewalk", "es": "El letrero pintado a mano de 3 Brothers Shop en la banqueta" },
   "home.carryTitle": { "en": "What We Carry", "es": "Nuestros Productos" },
   "home.seeAll": { "en": "See the whole shop", "es": "Ver toda la tienda" },
-  "home.featureAlt": { "en": "Two tall catrina figures", "es": "Dos catrinas altas" },
+  "home.featureAlt": { "en": "Catrina figure crowned with calla lilies", "es": "Catrina con corona de alcatraces" },
   "home.featureTitle": { "en": "Día de los Muertos, all year round", "es": "Día de los Muertos, los 365 días del año" },
   "home.featureBody": { "en": "Catrinas, painted calaveras, marigold accents and everything for your ofrenda, plus the fall décor that sold out at the farmers market.", "es": "Catrinas, calaveras pintadas, detalles de cempasúchil y todo para su ofrenda, además de la decoración de otoño que se agotó en el mercado." },
   "home.featureCta": { "en": "See what's new", "es": "Ver novedades" },
@@ -56,6 +56,8 @@
 
   "visit.pageTitle": { "en": "Visit & Contact", "es": "Visítenos y Contáctenos" },
   "visit.introPre": { "en": "Questions about a piece, or looking for something special? Call {owner} at", "es": "¿Preguntas sobre alguna pieza o busca algo especial? Llame a {owner} al" },
+  "visit.signTitle": { "en": "Look for Our Signs", "es": "Busque Nuestros Letreros" },
+  "visit.signAlt": { "en": "Shop sign: 3 Brothers Shop LLC, rustic furniture and Mexican imports, 130 S. Main St., Las Cruces NM 88001, 575-312-4669", "es": "Letrero de la tienda: 3 Brothers Shop LLC, muebles rústicos e importaciones mexicanas, 130 S. Main St., Las Cruces NM 88001, 575-312-4669" },
   "visit.title": { "en": "Visit the Shop", "es": "Visite la Tienda" },
   "visit.directions": { "en": "Get directions", "es": "Cómo llegar" },
   "visit.call": { "en": "Call {phone}", "es": "Llamar al {phone}" },

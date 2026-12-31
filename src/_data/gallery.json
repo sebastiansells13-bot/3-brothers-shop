@@ -1,10 +1,19 @@
 {
   "list": [
+    { "image": "/img/gallery/blue-catrina.jpg", "caption": "Tall catrina in blue with calla lilies", "captionEs": "Catrina alta de azul con alcatraces" },
+    { "image": "/img/gallery/sun-moon-mirror.jpg", "caption": "Sun and moon mosaic mirror", "captionEs": "Espejo de mosaico con sol y luna" },
+    { "image": "/img/gallery/black-floral-pottery.jpg", "caption": "Black floral pitcher and mugs", "captionEs": "Jarra y tazas negras con flores" },
+    { "image": "/img/gallery/saddle-stool.jpg", "caption": "Saddle-style cowhide stool", "captionEs": "Banco de piel de res estilo montura" },
     { "image": "/img/gallery/catrinas.jpg", "caption": "Catrinas, ready for Día de los Muertos", "captionEs": "Catrinas listas para el Día de los Muertos" },
+    { "image": "/img/gallery/mini-nativities.jpg", "caption": "Hand-painted mini nativities", "captionEs": "Mini nacimientos pintados a mano" },
+    { "image": "/img/gallery/sombrero-figure.jpg", "caption": "Sombrero figure on a painted bench", "captionEs": "Figura con sombrero en una banca pintada" },
+    { "image": "/img/gallery/wall-crosses.jpg", "caption": "Sculpted crucifixes for the wall", "captionEs": "Crucifijos esculpidos para la pared" },
     { "image": "/img/gallery/painted-table.jpg", "caption": "Hand-painted cactus pottery", "captionEs": "Cerámica de nopal pintada a mano" },
+    { "image": "/img/gallery/calla-lily-catrina.jpg", "caption": "Catrina with a calla lily bouquet", "captionEs": "Catrina con ramo de alcatraces" },
+    { "image": "/img/gallery/nativity-dome.jpg", "caption": "Nativity scene in a domed chapel", "captionEs": "Nacimiento en una capilla con cúpula" },
+    { "image": "/img/gallery/catrina-shelf.jpg", "caption": "Catrina in a hand-painted dress", "captionEs": "Catrina con vestido pintado a mano" },
     { "image": "/img/gallery/clay-figures.jpg", "caption": "Barro figurines with painted flowers", "captionEs": "Figuras de barro con flores pintadas" },
     { "image": "/img/gallery/longhorn-display.jpg", "caption": "Longhorns at the farmers market", "captionEs": "Cuernos de res en el mercado" },
-    { "image": "/img/gallery/skull-table.jpg", "caption": "Painted calaveras", "captionEs": "Calaveras pintadas" },
-    { "image": "/img/brand/storefront-sign.jpg", "caption": "Find our sign on Main Street", "captionEs": "Busque nuestro letrero en la calle Main" }
+    { "image": "/img/gallery/skull-table.jpg", "caption": "Painted calaveras", "captionEs": "Calaveras pintadas" }
   ]
 }
