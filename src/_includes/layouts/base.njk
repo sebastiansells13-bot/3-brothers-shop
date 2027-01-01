@@ -3,7 +3,7 @@
 {%- set pageTitle = (pageName + " · " + siteName) if pageName else siteName -%}
 {%- set pageDescription = description or metadata.description -%}
 {%- set pageUrl = metadata.url + page.url -%}
-{%- set socialImage = metadata.url + (image or "/img/posts/open-tomorrow.jpg") -%}
+{%- set socialImage = metadata.url + (image or "/img/brand/shop-sign.jpg") -%}
 <!doctype html>
 <html lang="{{ metadata.language }}">
 <head>
@@ -21,7 +21,7 @@
   <meta property="og:description" content="{{ pageDescription }}">
   <meta property="og:url" content="{{ pageUrl }}">
   <meta property="og:image" content="{{ socialImage }}">
-  <meta property="og:image:alt" content="{{ imageAlt or (title if image) or 'The 3 Brothers Shop LLC grand opening flyer: new location at 130 S Main St' }}">
+  <meta property="og:image:alt" content="{{ imageAlt or (title if image) or 'The 3 Brothers Shop LLC sign: rustic furniture and Mexican imports, 130 S. Main St., Las Cruces' }}">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="es_MX">
   {% if tags and "posts" in tags %}
