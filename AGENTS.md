@@ -12,7 +12,7 @@ Keep it up to date as the site diverges from the template.
 - **Status**: prospect concept, served at https://sebastiansells13-bot.github.io/3-brothers-shop/
   (`pathPrefix` is `/3-brothers-shop/`; Eleventy 3's base plugin prefixes root-relative
   URLs in HTML automatically, so don't add the `url` filter in templates). Switch
-  `pathPrefix`, the sitemap hostname and `metadata.url` when the site moves to a custom domain.
+  `pathPrefix` and `metadata.url` when the site moves to a custom domain.
 - **Design**: matches the Instagram graphics. Dark wood textures, parchment cards, chile
   red, marigold and turquoise, papel picado banners. Fonts are Rye (headings), Yellowtail
   (script accents) and Bitter (body). Tokens are in `src/_includes/css/variables.scss`.
@@ -82,7 +82,7 @@ Keep it up to date as the site diverges from the template.
   GitHub Actions to GitHub Pages)
 - **Templates**: Nunjucks for layouts and pages; Markdown for blog posts
 - **Styling**: Sass, compiled from `src/_includes/css/index.scss` to a content-hashed,
-  cache-busted `index.<hash>.css` (see `assetPaths` in `.eleventy.js`)
+  cache-busted `index.<hash>.css` (see `assetPaths` in `eleventy.config.cjs`)
 - **Content editing**: Pages CMS (`.pages.yml`) — the client edits structured content
   (posts, services, team members, etc.) through a GitHub-authenticated web UI with no
   code exposure. See `CMS-GUIDE.md` for the client-facing walkthrough.

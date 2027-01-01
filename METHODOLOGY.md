@@ -30,7 +30,8 @@ the heaviest stack.
 ## 3. Repo standup (per project)
 
 1. Use this repo as a GitHub template → new repo named for the client
-2. Set `CNAME`, `.eleventy.js` sitemap hostname, `package.json` name
+2. Set `CNAME`, `pathPrefix` in `eleventy.config.cjs`, `url` in `src/_data/metadata.json`,
+   `package.json` name
 3. Wire GitHub Pages (Settings → Pages → GitHub Actions) and, if applicable, Cloudflare
 4. Fill `src/_data/business.json` from the worksheet answers
 5. Update `AGENTS.md`/`CONTRIBUTING.md` for anything specific to this client
