@@ -1,4 +1,5 @@
-{# Icon links to the shop's social accounts. Set `socialClass` before including for a variant. #}
+{# Icon links to the shop's social accounts. Set `socialClass` before including for a variant.
+   The aria-label must contain the visible handle, so voice control users can say what they see. #}
 {% set networks = [
   { key: "instagram", label: "Instagram", handle: "@3brothersshopllc" },
   { key: "tiktok", label: "TikTok", handle: "@3.brothers.llc" },
@@ -6,8 +7,9 @@
 ] %}
 <ul class="social {{ socialClass }}">
   {% for n in networks %}{% if business.social[n.key] %}
+  {% set who = n.handle if n.handle != n.label else business.name %}
   <li>
-    <a href="{{ business.social[n.key] | safeUrl }}" rel="noopener noreferrer" target="_blank" aria-label="{{ business.name }} on {{ n.label }}" data-i18n-attr="aria-label:social.on" data-i18n-vars="{{ { name: business.name, network: n.label } | dump }}">
+    <a href="{{ business.social[n.key] | safeUrl }}" rel="noopener noreferrer" target="_blank" aria-label="{{ who }} on {{ n.label }}" data-i18n-attr="aria-label:social.on" data-i18n-vars="{{ { name: who, network: n.label } | dump }}">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         {% if n.key == "instagram" %}
         <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/>
